@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mydesain | Jasa Desain, Kreatif & Marketing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{--ink:#171a4a;--blue:#3b43e6;--sun:#ffd23f;--pink:#ff6b8a;--paper:#f5f6ff}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:'Bricolage Grotesque',Arial,sans-serif;line-height:1.15}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+a,button{font-family:'Nunito',Arial,sans-serif}
+.top{background:var(--blue);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding-top:20px}
+.logo{font:800 24px 'Bricolage Grotesque',sans-serif}
+.btn{display:inline-block;padding:13px 28px;border-radius:50px;border:2px solid var(--ink);background:var(--sun);color:var(--ink);font-weight:800;font-size:15px;text-decoration:none;cursor:pointer;box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.white{background:#fff}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:88px}
+.hero h1{font-size:clamp(38px,6vw,68px);font-weight:800}
+.hero p{font-size:19px;max-width:480px;margin:20px 0 32px}
+.cta{display:flex;gap:16px;flex-wrap:wrap}
+.art{position:relative;height:380px}
+.art div{position:absolute;width:210px;height:270px;border:3px solid var(--ink);border-radius:16px;box-shadow:8px 8px 0 var(--ink);padding:20px;color:var(--ink);font:800 30px/1.1 'Bricolage Grotesque',sans-serif}
+.art div::after{content:"";position:absolute;right:20px;bottom:20px;width:90px;height:90px;border-radius:50%;background:#fff}
+.art .a{background:var(--pink);left:4%;top:50px;transform:rotate(-9deg)}
+.art .b{background:var(--sun);left:30%;top:20px;transform:rotate(3deg)}
+.art .c{background:#7ee0c3;right:0;top:80px;transform:rotate(11deg)}
+section{padding-top:80px}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:28px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.tabs button{padding:10px 20px;border-radius:50px;border:2px solid var(--ink);background:#fff;color:var(--ink);font-weight:700;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;background:#fff;border:2px solid var(--ink);border-radius:16px;padding:20px;transition:box-shadow .15s}
+.card:hover{box-shadow:6px 6px 0 var(--blue)}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{font-weight:800;font-size:22px;color:var(--blue);margin:auto 0 14px}
+.card button{padding:11px 6px;border:0;border-radius:10px;background:var(--ink);color:#fff;font-weight:700;cursor:pointer}
+.card button:hover{background:var(--blue)}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:n}
+.steps li{counter-increment:n;border-top:4px solid var(--ink);padding-top:16px}
+.steps li::before{content:counter(n);font:800 48px 'Bricolage Grotesque',sans-serif;color:var(--pink)}
+.steps h3{margin-bottom:6px}
+.end{margin-top:88px;margin-bottom:72px;background:var(--sun);border:3px solid var(--ink);border-radius:24px;box-shadow:8px 8px 0 var(--ink);padding:48px 24px;text-align:center}
+.end h2{margin-bottom:24px}
+footer{background:var(--ink);color:#fff;text-align:center;padding:40px 20px}
+footer a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+@media(max-width:800px){
+.hero{grid-template-columns:1fr;padding-top:44px;padding-bottom:56px}
+.art{height:300px;overflow:hidden}
+.art div{width:150px;height:200px;font-size:22px;padding:14px}
+.art div::after{width:60px;height:60px}
+.grid{grid-template-columns:1fr 1fr;gap:12px}
+.card{padding:14px}.card h3{font-size:15px}.card p{font-size:18px}.card button{font-size:12.5px}
+.steps{grid-template-columns:1fr}
+section{padding-top:56px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+
+<body>
+<header class="top">
+<nav class="wrap"><div class="logo">Mydesain</div><a class="btn white" href="https://wa.me/6282281486780" target="_blank" rel="noopener">Chat kami</a></nav>
+<div class="wrap hero">
+<div>
+<h1>Bangun bisnismu bersama Mydesain</h1>
+<p>Desain, konten, dokumen, dan video untuk bisnismu, mulai dari Rp 15.000.</p>
+<div class="cta"><a class="btn" href="#layanan">Lihat layanan</a><a class="btn white" href="#cara">Cara pesan</a></div>
+</div>
+<div class="art" aria-hidden="true"><div class="a">Poster</div><div class="b">Feed Instagram</div><div class="c">Video promosi</div></div>
+</div>
+</header>
+
+<main class="wrap">
+<section id="layanan">
+<h2>Layanan &amp; harga</h2>
+<div class="tabs" id="tabs"></div>
+<div class="grid" id="services"></div>
+</section>
+<section id="cara">
+<h2>Cara pesan</h2>
+<ol class="steps">
+<li><h3>Pilih layanan</h3><p>Tentukan desain atau konten yang kamu butuhkan.</p></li>
+<li><h3>Kirim pesan WhatsApp</h3><p>Tekan tombol pesan, nama layanannya terisi otomatis.</p></li>
+<li><h3>Ceritakan kebutuhanmu</h3><p>Sampaikan konsep, materi, dan tenggat waktunya.</p></li>
+</ol>
+</section>
+<div class="end"><h2>Punya ide? Yuk, wujudkan.</h2><a class="btn white" href="https://wa.me/6282281486780" target="_blank" rel="noopener">Konsultasi via WhatsApp</a></div>
+</main>
+<footer>
+<strong>Mydesain</strong><br>
+Instagram: @mydesain.studio<br>
+TikTok: @mydesain.studio<br>
+Email: <a href="mailto:hello.mydesain@gmail.com" style="color:inherit">hello.mydesain@gmail.com</a>
+</footer>
+
+<script>
+const catalog=[
+["01 - Graphic Design",[
+["Poster / Pamflet","Rp 35.000"],
+["Brosur / Flyer","Rp 50.000"],
+["Sertifikat Digital","Rp 15.000"],
+["Undangan Digital","Rp 35.000"],
+["Banner Digital","Rp 40.000"]]],
+["02 - Social Media Design",[
+["Instagram Feed","Rp 25.000"],
+["Instagram Story","Rp 20.000"],
+["Carousel Instagram (5 slide)","Rp 75.000"],
+["Thumbnail YouTube","Rp 30.000"],
+["Paket 5 Konten Instagram","Rp 100.000"]]],
+["03 - Document & Presentation",[
+["PowerPoint (5 slide)","Rp 30.000"],
+["PowerPoint (10 slide)","Rp 60.000"],
+["CV / Resume","Rp 75.000"],
+["Proposal / Dokumen (5 halaman)","Rp 50.000"],
+["Company Profile (5 halaman)","Rp 100.000"]]],
+["04 - Creative Media",[
+["Video Presentasi (1–3 menit)","Rp 70.000"],
+["Video Promosi (30–60 detik)","Rp 80.000"],
+["Video Ucapan","Rp 30.000"],
+["Slideshow Foto","Rp 50.000"],
+["Editing Video Sederhana","Rp 30.000"]]]
+];
+
+const names=["Semua",...catalog.map(g=>g[0].slice(5))];
+function show(k){
+document.getElementById("services").innerHTML=catalog.filter((g,i)=>!k||i===k-1).flatMap(g=>g[1]).map(s=>`<div class="card"><h3>${s[0]}</h3><p>${s[1]}</p><button onclick="order('${s[0]}')">Pesan via WhatsApp</button></div>`).join("");
+document.querySelectorAll("#tabs button").forEach((b,i)=>b.setAttribute("aria-pressed",i===k));
+}
+document.getElementById("tabs").innerHTML=names.map((n,i)=>`<button onclick="show(${i})">${n}</button>`).join("");
+show(0);
+
+function order(n){
+const wa="6282281486780";
+const text=encodeURIComponent("Halo Mydesain, saya ingin memesan: "+n);
+window.open(`https://wa.me/${wa}?text=${text}`,"_blank");
+}
+
+</script>
+
+</body>
+</html>
