@@ -54,7 +54,7 @@ footer a{color:inherit}
 :focus-visible{outline:3px solid var(--pink);outline-offset:3px}
 @media(max-width:800px){
 .hero{grid-template-columns:1fr;padding-top:44px;padding-bottom:56px}
-.art{height:300px;overflow:hidden}
+.art{height:300px;overflow-x:clip}
 .art div{width:150px;height:200px;font-size:22px;padding:14px}
 .art div::after{width:60px;height:60px}
 .grid{grid-template-columns:1fr 1fr;gap:12px}
@@ -63,6 +63,20 @@ footer a{color:inherit}
 section{padding-top:56px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.art div{transition:translate .25s ease}
+.art .a:hover{translate:-24px -14px}
+.art .b:hover{translate:-14px -30px}
+.art .c:hover{translate:14px -18px}
+@media(prefers-reduced-motion:reduce){.art div{transition:none}}
+@media(min-width:1024px){
+.wrap{max-width:1600px;padding-left:5vw;padding-right:5vw}
+.hero{grid-template-columns:1fr 1fr;min-height:calc(100vh - 80px);padding-top:40px;padding-bottom:56px}
+.hero h1{max-width:640px;font-size:clamp(46px,4.8vw,72px)}
+.grid{grid-template-columns:repeat(5,1fr)}
+.end{display:flex;justify-content:space-between;align-items:center;gap:24px;text-align:left;padding:48px}
+.end h2{margin:0}
+footer{text-align:left;padding:36px 5vw}
+}
 </style>
 </head>
 
@@ -96,7 +110,6 @@ section{padding-top:56px}
 <div class="end"><h2>Punya ide? Yuk, wujudkan.</h2><a class="btn white" href="https://wa.me/6282281486780" target="_blank" rel="noopener">Konsultasi via WhatsApp</a></div>
 </main>
 <footer>
-<strong>Mydesain</strong><br>
 Instagram: @mydesain.studio<br>
 TikTok: @mydesain.studio<br>
 Email: <a href="mailto:hello.mydesain@gmail.com" style="color:inherit">hello.mydesain@gmail.com</a>
